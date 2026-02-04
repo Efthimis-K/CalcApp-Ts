@@ -1,0 +1,49 @@
+.button {
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background-color: #505050;
+    color: #ffffff;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.button.operator {
+    background-color: #ff9500;
+    color: #ffffff;
+}
+
+.button.operator:hover {
+    background-color: #ffa500;
+}
+
+.button.equals {
+    background-color: #ff9500;
+    color: #ffffff;
+    grid-column: span 2;
+}
+
+.button.equals:hover {
+    background-color: #ffa500;
+}
+
+.button.action {
+    background-color: #505050;
+    color: #ffffff;
+}
+
+.button.action:hover {
+    background-color: #606060;
+}
